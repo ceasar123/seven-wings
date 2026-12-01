@@ -1,0 +1,15 @@
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# python / node
+__pycache__/
+*.pyc
+node_modules/
+# test output
+kanit/
+# secrets (never commit)
+.env
+*.key
+*.pem

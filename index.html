@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1d2128">
+<title>Yedi Kanat / Seven Wings</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/oyun.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/","postprocessing":"./lib/pp/postprocessing.js","three.quarks":"./lib/quarks/three.quarks.esm.js","quarks.core":"./lib/quarks/quarks.core.esm.js","yuka":"./lib/yuka/yuka.module.js"}}</script>
+</head>
+<body>
+<div id="sahne"></div>
+<div id="yukleme"><div class="yk_ic"><div class="yk_ad">Yedi Kanat</div><div class="yk_alt" lang="en">Seven Wings</div>
+  <div class="yk_cubuk"><i id="yk_dolu"></i></div><div id="yk_y">Yükleniyor</div></div></div>
+<script>(function(){var q=new URLSearchParams(location.search),d=q.get('dil');try{d=d||localStorage.getItem('yk_dil')}catch(e){}d=d||((navigator.language||'tr').toLowerCase().indexOf('tr')===0?'tr':'en');
+if(d==='en'){document.querySelector('.yk_ad').textContent='Seven Wings';document.querySelector('.yk_alt').textContent='Yedi Kanat';document.querySelector('.yk_alt').lang='tr';document.getElementById('yk_y').textContent='Loading';document.documentElement.lang='en';}})();</script>
+<div id="hizkat"></div>
+<div id="flas"></div>
+<div id="degis_flas"></div>
+<div id="karar"></div>
+
+<div id="baslik" class="kat gorunur">
+  <div class="baslik_ic">
+    <h1 id="b_baslik">Yedi Kanat</h1>
+    <div id="b_alt" class="alt">Seven Wings</div>
+    <div id="b_tema"></div>
+    <div class="bolumler"><button id="b_basla" class="ana">Başla</button><button id="b_b2" class="ana gizli"></button><div id="b_not" class="gizli"></div></div>
+    <div id="b_kontrol"></div>
+    <div id="b_kulak"></div>
+    <div class="secenek">
+      <button id="b_tr" class="kucuk">TR</button><button id="b_en" class="kucuk">EN</button>
+      <button id="b_ses" class="kucuk">Ses açık</button><button id="b_tam" class="kucuk">Tam ekran</button>
+    </div>
+  </div>
+</div>
+
+<div id="hud" class="kat">
+  <div id="suru"></div>
+  <div id="kus_ad"></div>
+  <div id="tek_ip"></div>
+  <div id="iz"><span id="iz_tuy"></span><span id="iz_y">Kanat İzi 0/7</span></div>
+  <div id="isik"><span id="isik_n"></span><span id="isik_y">0</span></div>
+  <div id="cubuk"><div id="cubuk_top"></div></div>
+  <div id="pusula" role="button"><div id="pu_ic"></div><i id="pu_orta"></i><i id="pu_hedef"></i><span id="pu_uzak"></span><i id="pu_sol">‹</i><i id="pu_sag">›</i></div>
+  <div id="gorev"><span id="gorev_y"></span></div>
+  <button id="harita_dug" class="pu_dug"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <div id="kenar_ok"><svg viewBox="0 0 56 56" width="56" height="56"><circle cx="28" cy="28" r="24" fill="rgba(20,18,16,.5)" stroke="rgba(241,207,143,.7)" stroke-width="1.5"/><path d="M49 28 L31 12 L31 22 L9 22 L9 34 L31 34 L31 44 Z" fill="#f6d796" stroke="#2a1f0c" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
+  <div id="sv_dayan"><i id="sv_dayan_d"></i></div>
+  <div id="sv_hedef"><span id="sv_hedef_ad"></span><div id="sv_ces"><i id="sv_ces_d"></i></div></div>
+  <div id="sv_kilit"></div>
+  <div id="dugmeler">
+    <div id="dikey"><button id="yuksel" class="yuvarlak kucukd">▲</button><button id="alcal" class="yuvarlak kucukd">▼</button></div>
+    <button id="kon" class="yuvarlak gizli">KON</button>
+    <button id="degis" class="yuvarlak gizli">DEĞİŞ</button>
+    <button id="guc" class="yuvarlak buyuk">GÜÇ<span id="guc_ad"></span></button>
+    <button id="kanat" class="yuvarlak sv">KANAT</button>
+    <button id="gaga" class="yuvarlak sv">GAGA</button>
+    <button id="takla" class="yuvarlak sv">TAKLA</button>
+  </div>
+</div>
+
+<div id="yuva" class="kat"><div id="yuva_ust"><span id="yuva_isik"></span><span id="yuva_not"></span></div><div id="yuva_dallar"></div></div>
+<div id="bolumkart" class="kat"><div id="bolum_ad"></div><div id="bolum_hedef"></div></div>
+<div id="hatira" class="kat"><div id="hatira_b"></div><div id="hatira_y"></div></div>
+<div id="harita" class="kat"><canvas id="harita_c"></canvas><div id="harita_y"></div></div>
+<div id="bitiskart" class="kat"><div class="bt_ic">
+  <div id="bt_baslik"></div><div id="bt_alt"></div>
+  <div id="bt_tablo"></div>
+  <div id="bt_gizli"></div>
+  <div id="bt_yakinda"></div>
+  <div id="bt_jenerik"></div>
+  <div class="bt_dug"><button id="bt_b2" class="ana gizli"></button><button id="bt_devam" class="ana"></button><button id="bt_bastan" class="kucuk"></button></div>
+</div></div>
+<div id="belgesel"></div><div id="kesit_ust"></div><div id="kesit_alt"></div><div id="kesit_not"></div>
+<div id="b2_hiz"></div>
+<div id="altyazi"></div>
+<div id="kus_kart"></div>
+<div id="cevir"><div class="tel"></div><div id="cevir_y">Telefonu yan çevir</div></div>
+
+<script type="module" src="js/giris.js"></script>
+</body>
+</html>
