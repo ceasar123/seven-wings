@@ -1,0 +1,77 @@
+{
+ "bpm": 90,
+ "olcu_sn": 2.6666666666666665,
+ "ton": "D minör (hicaz renkli)",
+ "parcalar": {
+  "kesif_sakin": {
+   "dosya": "kesif_sakin.mp3",
+   "tur": "dongu",
+   "dongu_sn": 72.0,
+   "olcu": 27,
+   "lufs": -20.5,
+   "tepe_dbfs": -9.2,
+   "sure_sn": 72.0,
+   "bayt": 864906
+  },
+  "kesif_hareket": {
+   "dosya": "kesif_hareket.mp3",
+   "tur": "dongu",
+   "dongu_sn": 72.0,
+   "olcu": 27,
+   "lufs": -18.4,
+   "tepe_dbfs": -5.2,
+   "sure_sn": 72.0,
+   "bayt": 864906
+  },
+  "gerilim": {
+   "dosya": "gerilim.mp3",
+   "tur": "dongu",
+   "dongu_sn": 42.6667,
+   "olcu": 16,
+   "lufs": -19.5,
+   "tepe_dbfs": -1.9,
+   "sure_sn": 42.667,
+   "bayt": 512879
+  },
+  "savas": {
+   "dosya": "savas.mp3",
+   "tur": "dongu",
+   "dongu_sn": 72.0,
+   "olcu": 27,
+   "lufs": -17.4,
+   "tepe_dbfs": -6.4,
+   "sure_sn": 72.0,
+   "bayt": 864906
+  },
+  "sualti": {
+   "dosya": "sualti.mp3",
+   "tur": "dongu",
+   "dongu_sn": 40.0,
+   "olcu": 15,
+   "lufs": -21.4,
+   "tepe_dbfs": -9.1,
+   "sure_sn": 40.0,
+   "bayt": 480906
+  },
+  "zafer": {
+   "dosya": "zafer.mp3",
+   "tur": "stinger",
+   "dongu_sn": null,
+   "olcu": null,
+   "lufs": -17.3,
+   "tepe_dbfs": -4.6,
+   "sure_sn": 10.0,
+   "bayt": 120729
+  },
+  "tuy_bulundu": {
+   "dosya": "tuy_bulundu.mp3",
+   "tur": "stinger",
+   "dongu_sn": null,
+   "olcu": null,
+   "lufs": -18.2,
+   "tepe_dbfs": -3.2,
+   "sure_sn": 5.0,
+   "bayt": 60857
+  }
+ }
+}
